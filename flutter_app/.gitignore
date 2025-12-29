@@ -1,0 +1,72 @@
+# .gitignore para Projeto Flutter
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Flutter
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+build/
+.gradle/
+.android/
+
+# iOS/macOS
+ios/.symlinks/
+ios/.generated/
+ios/Flutter/.last_build_id
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/Flutter-Debug.xcconfig
+macos/Flutter/Flutter-Release.xcconfig
+
+# Android
+local.properties
+GeneratedPluginRegistrant.gradle
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# API Keys
+api_keys.dart
+secrets.dart
+
+# Build artifacts
+*.apk
+*.ipa
+*.app
+
+# Logs
+*.log
+
+# Node.js (se usar backend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (se usar scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/

@@ -1,0 +1,53 @@
+name: personalized_stationery_app
+description: "Aplicativo para gerar arte de papelaria personalizada usando IA Gemini"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Variáveis de ambiente
+  flutter_dotenv: ^5.1.0
+
+  # IA e APIs
+  google_generative_ai: ^0.4.2
+  
+  # Imagens e Câmera
+  image_picker: ^1.0.5
+  cached_network_image: ^3.3.1
+  
+  # PDF e Downloads
+  pdf: ^3.10.7
+  printing: ^5.11.2
+  path_provider: ^2.1.1
+  
+  # UI
+  flutter_markdown: ^0.6.19
+  
+  # Estado e Async
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets podem ser adicionados aqui
+  # assets:
+  #   - assets/images/
+  # 
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: assets/fonts/Schyler-Regular.ttf
+  #       - asset: assets/fonts/Schyler-Italic.ttf
+  #         style: italic
